@@ -21,4 +21,4 @@ sd-webui-openpose-editor（fabiencomte フォーク, dist 配置済み）をモ�
 - プレビュー実行後（JSON リンクが出た後）にだけ Edit が表示されます
 - 入力画像があれば背景として読み込みます（取得できない場合は黒背景）
 - Python 側は一切変更しません（JS と CSS のみ）
-- - 動作確認環境：Forge Neo Version neo 2.33（他のバージョンでは未確認）
+- 動作確認環境：Forge Neo Version neo 2.33（他のバージョンでは未確認）
