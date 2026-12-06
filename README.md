@@ -5,6 +5,10 @@ sd-webui-openpose-editor（fabiencomte フォーク, dist 配置済み）をモ�
 編集後に「ControlNetにポーズを送信」を押すと、結果が ControlNet に反映されます。
 
 ## 導入
+入手は [Releases](https://github.com/gororinco/forge-neo-openpose-edit/releases) ページの Assets にある `forge-neo-openpose-edit.zip` をダウンロードしてください。
+（緑の「Code」ボタンからの Download ZIP でも中身は同じですが、展開時のフォルダ名に `-main` が付きます）
+
+Download `forge-neo-openpose-edit.zip` from the Assets on the [Releases](https://github.com/gororinco/forge-neo-openpose-edit/releases) page.
 1. `forge-neo-openpose-edit` フォルダごと、Forge Neo の `extensions` フォルダに置く
 2. Forge Neo を再起動（ブラウザは Ctrl+F5）
 
